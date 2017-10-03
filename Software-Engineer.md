@@ -13,7 +13,7 @@
 3. be a team contributor. We embrace your proactive activities.
 4. have effective communication skills in verbal and writing.
 
-### Skills
+### Required Skills
 
 1. Familiar with Unix systems. git is the must.
 2. Ruby, Rails development.
