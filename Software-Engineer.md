@@ -3,7 +3,7 @@
 ### Responsibility
 
 - build and operate web application based on Ruby on Rails.
-- catch up with business requirements
+- working closely with business requirements
 
 ### We want you to
 
