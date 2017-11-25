@@ -1,7 +1,7 @@
 ### Responsibility
 
 - build and operate web application based on Ruby on Rails.
-- working closely with business team.
+- working closely with our business team.
 
 ### We want you to
 
@@ -15,7 +15,7 @@
 
 1. Familiar with Unix systems. git is the must.
 2. Ruby, Rails development.
-3. JavaScript ReactJS, WebPack, Babel, CoffeeScript, etc.
+3. JavaScript, ReactJS, Vuejs, WebPack, Babel, CoffeeScript, etc.
 4. HTML, CSS(SCSS, SASS, Less, Stylus)
 5. Business-level fluency in Japanese.
 
